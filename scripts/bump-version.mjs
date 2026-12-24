@@ -26,6 +26,7 @@ function gh(...args) {
     if (error.code === 'ENOENT') {
       throw new Error(
         'GitHub CLI (gh) is required. Install it with `brew install gh`, then run `gh auth login`.',
+        { cause: error },
       );
     }
     throw error;

@@ -10,7 +10,7 @@
 
 ## Environment and commands
 
-- Use Node.js `26.13.1` and npm `11.19.1` as specified by `.nvmrc` and `package.json`.
+- Use Node.js `26.15.1` and npm `11.19.1` as specified by `.nvmrc` and `package.json`.
 - `npm run check` runs lint, formatting, TypeScript checking, and unit tests.
 - `npm run build` creates web, Chrome, and Firefox products; individual builds are available through `build:web`, `build:chrome`, and `build:firefox`.
 - The website targets the GitHub Pages `/ChainBeacon/` repository path. Extension builds must use relative asset URLs.

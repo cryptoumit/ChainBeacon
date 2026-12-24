@@ -15,14 +15,14 @@ function BitcoinNetwork() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [failed, setFailed] = useState(false);
-  const inFlight = useRef(false);
+  const inFlightRef = useRef(false);
 
   useEffect(() => {
     let active = true;
 
     async function refresh() {
-      if (inFlight.current) return;
-      inFlight.current = true;
+      if (inFlightRef.current) return;
+      inFlightRef.current = true;
       if (active) {
         setRefreshing(true);
         setFailed(false);
@@ -43,7 +43,7 @@ function BitcoinNetwork() {
       } catch {
         if (active) setFailed(true);
       } finally {
-        inFlight.current = false;
+        inFlightRef.current = false;
         if (active) {
           setLoading(false);
           setRefreshing(false);
@@ -58,14 +58,14 @@ function BitcoinNetwork() {
     );
     return () => {
       active = false;
-      inFlight.current = false;
+      inFlightRef.current = false;
       window.clearInterval(interval);
     };
   }, []);
 
   async function handleRefresh() {
-    if (inFlight.current) return;
-    inFlight.current = true;
+    if (inFlightRef.current) return;
+    inFlightRef.current = true;
     setRefreshing(true);
     setFailed(false);
     try {
@@ -81,7 +81,7 @@ function BitcoinNetwork() {
     } catch {
       setFailed(true);
     } finally {
-      inFlight.current = false;
+      inFlightRef.current = false;
       setLoading(false);
       setRefreshing(false);
     }

@@ -44,7 +44,7 @@ The web and extension apps compose their own page layouts and reuse `@chainbeaco
 
 ## Development
 
-Requirements: Node.js `26.13.1` (see `.nvmrc`) and npm `11.19.1`.
+Requirements: Node.js `26.15.1` (see `.nvmrc`) and npm `11.19.1`.
 
 ```sh
 nvm install && nvm use
