@@ -38,8 +38,8 @@
     "viem": "^2.58.14"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@eslint-react/eslint-plugin": "^5.30.10",
+    "@eslint/js": "^10.0.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.3.1",
