@@ -140,7 +140,7 @@ gh(
   '--draft',
   '--generate-notes',
   '--title',
-  `ChainBeacon ${nextVersion}`,
+  nextVersion,
   '--repo',
   repository,
 );
